@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LYVRA Rooftop Café & Resto | Sainikpuri, Hyderabad</title>
+  <meta name="description" content="LYVRA Rooftop Café & Resto in Sainikpuri, Hyderabad. Experience Chinese, Continental & Indian cuisine, private celebrations, live band nights, and F1 screenings under the open sky." />
+  <meta name="theme-color" content="#0B0B0C" />
+
+  <!-- Google Fonts: Cormorant Garamond (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="is-loading">
+
+  <!-- Top Scroll Progress Indicator -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtle Atmospheric Film Grain -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Custom Cursor (Desktop Only) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       1. PRELOADER
+       ========================================================= -->
+  <div class="preloader" id="preloader" role="status" aria-label="Loading LYVRA Rooftop Café & Resto">
+    <div class="preloader__curtain preloader__curtain--top"></div>
+    <div class="preloader__curtain preloader__curtain--bottom"></div>
+
+    <div class="preloader__content">
+      <!-- Botanical & Rooftop Crest SVG inspired by LYVRA's emblem -->
+      <div class="preloader__crest" aria-hidden="true">
+        <svg viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M15 48C25 26 42 15 60 15C78 15 95 26 105 48" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3" />
+          <path d="M26 44C35 28 47 21 60 21C73 21 85 28 94 44" stroke="#D4944A" stroke-width="1" stroke-linecap="round" />
+          <circle cx="60" cy="12" r="2.5" fill="#D4944A" />
+          <circle cx="38" cy="20" r="1.5" fill="#848F6C" />
+          <circle cx="82" cy="20" r="1.5" fill="#848F6C" />
+          <path d="M54 36L60 28L66 36H54Z" stroke="#F5F0E6" stroke-width="1" />
+        </svg>
+      </div>
+
+      <div class="preloader__logo" aria-label="LYVRA">
+        <span class="preloader__letter">L</span>
+        <span class="preloader__letter">Y</span>
+        <span class="preloader__letter">V</span>
+        <span class="preloader__letter">R</span>
+        <span class="preloader__letter">A</span>
+      </div>
+
+      <p class="preloader__tagline">ROOFTOP CAFÉ &amp; RESTO • SAINIKPURI</p>
+
+      <div class="preloader__progress-wrap">
+        <div class="preloader__bar">
+          <div class="preloader__bar-fill" id="preloaderBar"></div>
+        </div>
+        <div class="preloader__meta">
+          <span>ELEVATING THE EVENING</span>
+          <span class="preloader__counter" id="preloaderCounter">00%</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       NAVIGATION HEADER
+       ========================================================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="brand" aria-label="LYVRA Rooftop Café & Resto Home">
+        <span class="brand__name">LYVRA</span>
+        <span class="brand__sub">ROOFTOP CAFÉ &amp; RESTO</span>
+      </a>
+
+      <nav class="nav" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav__list">
+          <li><a href="#about" class="nav__link">Story</a></li>
+          <li><a href="#menu" class="nav__link">Cuisine</a></li>
+          <li><a href="#experience" class="nav__link">Rooftop</a></li>
+          <li><a href="#celebrations" class="nav__link">Celebrations</a></li>
+          <li><a href="#gallery" class="nav__link">Gallery</a></li>
+          <li><a href="#contact" class="nav__link">Location</a></li>
+        </ul>
+      </nav>
+
+     <div class="header__actions">
+        <a href="https://www.instagram.com/the_lyvra_rooftop/" target="_blank" rel="noopener noreferrer" class="header__ig" aria-label="Follow LYVRA on Instagram">
+          <i data-lucide="instagram"></i>
+        </a>
+        <a href="#contact" class="btn btn--amber btn--sm magnetic-btn">
+          <span>Reserve Table</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+
+    </header>
+
+  <!-- Mobile Fullscreen Navigation Overlay -->
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+     <div class="mobile-nav__inner">
+        <span class="mobile-nav__eyebrow">NAVIGATION</span>
+        <ul class="mobile-nav__list">
+          <li><a href="#about" class="mobile-nav__link">01. Our Story</a></li>
+          <li><a href="#menu" class="mobile-nav__link">02. Our Menu</a></li>
+          <li><a href="#experience" class="mobile-nav__link">03. The Rooftop</a></li>
+          <li><a href="#celebrations" class="mobile-nav__link">04. Celebrations</a></li>
+          <li><a href="#gallery" class="mobile-nav__link">05. Visual Gallery</a></li>
+          <li><a href="#contact" class="mobile-nav__link">06. Reserve &amp; Visit</a></li>
+        </ul>
+        <div class="mobile-nav__footer">
+          <p>📍 Sainikpuri, Hyderabad</p>
+          <div class="mobile-nav__socials">
+            <a href="https://www.instagram.com/the_lyvra_rooftop/" target="_blank" rel="noopener noreferrer">@the_lyvra_rooftop</a>
+            <a href="https://www.google.com/maps/place/THE+LYVRA+ROOFTOP+CAF%C3%89+%26+RESTO/@17.4887982,78.5370554,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb9b6c3c49ebe5:0x4052353ac5b8ff3!8m2!3d17.4887982!4d78.5396303!16s%2Fg%2F11yny0n5c7?authuser=0&entry=ttu&g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+
+    <!-- =========================================================
+         2. HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="hero">
+      <!-- Background Visual with Clip-Path Reveal -->
+      <div class="hero__media-wrap" id="heroMediaWrap">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=2000&q=85"
+          alt="LYVRA Rooftop Café & Resto warm evening ambience"
+          class="hero__img"
+          id="heroImg"
+          fetchpriority="high"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <div class="hero__badge-row" id="heroBadge">
+            <span class="pill-badge">
+              <span class="pill-badge__dot"></span>
+              SAINIKPURI, HYDERABAD
+            </span>
+            <span class="hero__cuisines">CHINESE • CONTINENTAL • INDIAN</span>
+          </div>
+
+          <h1 class="hero__title" id="heroTitle" data-split="words">
+            Above the Ordinary. Beyond the Everyday.
+          </h1>
+
+          <p class="hero__subtitle" id="heroSubtitle">
+            An open-air sanctuary perched above Sainikpuri. Where global flavours, warm canopy lights, live acoustic rhythms, and twilight conversations come together.
+          </p>
+
+          <div class="hero__actions" id="heroActions">
+            <a href="#menu" class="btn btn--primary magnetic-btn">
+              <span>Explore Menu</span>
+              <i data-lucide="arrow-up-right"></i>
+            </a>
+            <a href="#contact" class="btn btn--outline magnetic-btn">
+              <span>Reserve Table</span>
+              <i data-lucide="calendar-clock"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Editorial Highlights -->
+        <div class="hero__bottom-bar" id="heroBottomBar">
+          <div class="hero__highlights">
+            <div class="hero__highlight-item">
+              <span class="hero__highlight-label">CULINARY CRAFT</span>
+              <p class="hero__highlight-value">Wok-Fired Chinese, Continental &amp; Indian</p>
+            </div>
+            <div class="hero__highlight-divider"></div>
+            <div class="hero__highlight-item">
+              <span class="hero__highlight-label">GATHERINGS</span>
+              <p class="hero__highlight-value">Private Celebrations &amp; Meetings</p>
+            </div>
+            <div class="hero__highlight-divider"></div>
+            <div class="hero__highlight-item">
+              <span class="hero__highlight-label">CULTURE</span>
+              <p class="hero__highlight-value">Live Band Nights &amp; F1 Screenings</p>
+            </div>
+          </div>
+
+          <a href="#about" class="hero__scroll-cue" aria-label="Scroll down to About section">
+            <span class="hero__scroll-text">SCROLL</span>
+            <span class="hero__scroll-line"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atmospheric Marquee Ribbon -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>CHINESE • CONTINENTAL • INDIAN</span>
+          <span class="marquee__star">✦</span>
+          <span>GLOBAL FLAVOURS | ROOFTOP VIBES</span>
+          <span class="marquee__star">✦</span>
+          <span>PRIVATE CELEBRATIONS &amp; MEETINGS</span>
+          <span class="marquee__star">✦</span>
+          <span>LIVE MUSIC &amp; F1 SCREENINGS</span>
+          <span class="marquee__star">✦</span>
+          <span>SAINIKPURI, HYDERABAD</span>
+          <span class="marquee__star">✦</span>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>CHINESE • CONTINENTAL • INDIAN</span>
+          <span class="marquee__star">✦</span>
+          <span>GLOBAL FLAVOURS | ROOFTOP VIBES</span>
+          <span class="marquee__star">✦</span>
+          <span>PRIVATE CELEBRATIONS &amp; MEETINGS</span>
+          <span class="marquee__star">✦</span>
+          <span>LIVE MUSIC &amp; F1 SCREENINGS</span>
+          <span class="marquee__star">✦</span>
+          <span>SAINIKPURI, HYDERABAD</span>
+          <span class="marquee__star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         3. ABOUT LYVRA SECTION
+         ========================================================= -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about__header">
+          <span class="section-eyebrow reveal-up">01 / THE LYVRA STORY</span>
+          <h2 class="about__statement" data-split="words">
+            Crafted for those who seek global flavours, open skies, and unhurried evenings above the city hum.
+          </h2>
+        </div>
+
+        <div class="about__grid">
+          <!-- Left Column: Editorial Dual Image Stack -->
+          <div class="about__visuals">
+            <div class="about__img-main parallax-wrap reveal-clip">
+              <img
+                src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80"
+                alt="Warmly lit rooftop dining space at LYVRA"
+                loading="lazy"
+                class="parallax-img"
+              />
+              <div class="about__img-caption">
+                <i data-lucide="sparkles"></i>
+                <span>Checkered Canopy &amp; Twilight Deck • Sainikpuri</span>
+              </div>
+            </div>
+
+            <div class="about__img-secondary reveal-up">
+              <img
+                src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+                alt="Artisanal plates and culinary craft at LYVRA"
+                loading="lazy"
+              />
+            </div>
+
+            <!-- Emblem Stamp -->
+            <div class="about__stamp" aria-hidden="true">
+              <svg viewBox="0 0 140 140" class="about__stamp-svg">
+                <defs>
+                  <path id="circlePath" d="M 70, 70 m -54, 0 a 54,54 0 1,1 108,0 a 54,54 0 1,1 -108,0" />
+                </defs>
+                <text fill="#D4944A" font-size="9.5" letter-spacing="3.2">
+                  <textPath href="#circlePath">
+                    LYVRA ROOFTOP CAFÉ &amp; RESTO • SAINIKPURI •
+                  </textPath>
+                </text>
+              </svg>
+              <i data-lucide="flame" class="about__stamp-icon"></i>
+            </div>
+          </div>
+
+          <!-- Right Column: Narrative & Pillars -->
+          <div class="about__narrative">
+            <p class="about__lead reveal-up">
+              Tucked amid the leafy avenues of <strong>Sainikpuri, Hyderabad</strong>, LYVRA Rooftop Café &amp; Resto was reimagined as more than a dining room—it is an elevated social living room under the stars.
+            </p>
+            <p class="about__body reveal-up">
+              Beneath our signature warm Edison-bulb grid ceiling, lush botanical accents, and cinema-inspired art walls, the atmosphere shifts effortlessly with the sun. Calm afternoon coffees and creative meetings give way to lively dinners, acoustic band nights, and high-octane race screenings.
+            </p>
+            <p class="about__body reveal-up">
+              Our kitchen bridges three beloved culinary worlds—bold <strong>Chinese</strong> wok creations, comforting <strong>Continental</strong> classics, and soulful <strong>Indian</strong> delicacies—so every seat at the table finds its favourite indulgence.
+            </p>
+
+            <div class="about__pillars">
+              <div class="about__pillar reveal-up">
+                <span class="about__pillar-num">I</span>
+                <div>
+                  <h3 class="about__pillar-title">Tri-Cuisine Mastery</h3>
+                  <p class="about__pillar-desc">From creamy artisanal pastas and garlic brioche to fiery Sichuan woks and smoky Indian kebabs.</p>
+                </div>
+              </div>
+
+              <div class="about__pillar reveal-up">
+                <span class="about__pillar-num">II</span>
+                <div>
+                  <h3 class="about__pillar-title">Rooftop Ambience</h3>
+                  <p class="about__pillar-desc">Open-air breeze, warm geometric lighting, greenery-draped pergolas, and curated music.</p>
+                </div>
+              </div>
+
+              <div class="about__pillar reveal-up">
+                <span class="about__pillar-num">III</span>
+                <div>
+                  <h3 class="about__pillar-title">Celebrations &amp; Culture</h3>
+                  <p class="about__pillar-desc">Host private birthdays, corporate huddles, live indie band gigs, and Formula 1 watch parties.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about__cta-row reveal-up">
+              <a href="#menu" class="link-arrow">
+                <span>Explore Culinary Chapters</span>
+                <i data-lucide="arrow-right"></i>
+              </a>
+              <a href="https://www.instagram.com/the_lyvra_rooftop/" target="_blank" rel="noopener noreferrer" class="link-arrow link-arrow--muted">
+                <span>@the_lyvra_rooftop</span>
+                <i data-lucide="external-link"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. OUR MENU (GSAP HORIZONTAL SCROLL GALLERY)
+         ========================================================= -->
+    <section class="menu-section" id="menu">
+      <div class="menu-pin-wrap" id="menuPinWrap">
+        <div class="container menu-section__top">
+          <div class="menu-section__title-group">
+            <span class="section-eyebrow">02 / CULINARY CURATION</span>
+            <h2 class="section-title" data-split="words">Global Flavours, One Rooftop</h2>
+          </div>
+
+          <!-- Category Quick-Jump Pills & Full Menu Trigger -->
+          <div class="menu-section__controls">
+            <div class="menu-nav-pills" id="menuNavPills" role="tablist" aria-label="Menu Categories">
+              <button class="menu-pill is-active" data-index="0" role="tab">01. Chinese</button>
+              <button class="menu-pill" data-index="1" role="tab">02. Continental</button>
+              <button class="menu-pill" data-index="2" role="tab">03. Indian</button>
+              <button class="menu-pill" data-index="3" role="tab">04. Beverages</button>
+              <button class="menu-pill" data-index="4" role="tab">05. Desserts</button>
+            </div>
+            <button class="btn btn--ghost btn--sm" id="openFullMenuBtn">
+              <i data-lucide="book-open"></i>
+              <span>Tasting Index</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Horizontal Scrolling Track -->
+        <div class="menu-track-viewport">
+          <div class="menu-track" id="menuTrack">
+
+            <!-- CARD 1: CHINESE -->
+            <article class="menu-card" data-category="chinese">
+              <div class="menu-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=1000&q=80"
+                  alt="Chinese Wok and Pan-Asian Delicacies at LYVRA"
+                  loading="lazy"
+                />
+                <span class="menu-card__chapter">CHAPTER 01</span>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <span class="menu-card__tag">WOK &amp; AROMATICS</span>
+                  <h3 class="menu-card__title">Chinese Craft</h3>
+                </div>
+                <p class="menu-card__desc">
+                  High-flame wok creations infused with toasted sesame, Sichuan peppercorn, roasted garlic, and house-fermented chilli oils.
+                </p>
+                <!-- Editable Menu Highlights (Prices intentionally left as editable descriptors) -->
+                <ul class="menu-card__list">
+                  <li>
+                    <span class="dish-name">Crispy Honey Chilli Lotus Stem</span>
+                    <span class="dish-meta" contenteditable="false" data-editable="price">Chef’s Signature</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Schezwan Pepper Cottage Cheese / Chicken</span>
+                    <span class="dish-meta" data-editable="price">Wok Tossed</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Burnt Garlic &amp; Scallion Hakka Noodles</span>
+                    <span class="dish-meta" data-editable="price">House Favourite</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Asian Greens &amp; Crispy Chilli Bao</span>
+                    <span class="dish-meta" data-editable="price">Small Plate</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- CARD 2: CONTINENTAL -->
+            <article class="menu-card" data-category="continental">
+              <div class="menu-card__media">
+                <img
+                  src="pasta.jpg"
+                  alt="Creamy Continental Pasta with Toasted Garlic Bread at LYVRA"
+                  loading="lazy"
+                />
+                <span class="menu-card__chapter">CHAPTER 02</span>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <span class="menu-card__tag">EUROPEAN COMFORT</span>
+                  <h3 class="menu-card__title">Continental Table</h3>
+                </div>
+                <p class="menu-card__desc">
+                  Velvety artisanal pastas served with golden herb-garlic toast, gourmet wood-style flatbreads, and pan-seared continental mains.
+                </p>
+                <ul class="menu-card__list">
+                  <li>
+                    <span class="dish-name">Creamy Alfredo Pasta with Herb Garlic Toast</span>
+                    <span class="dish-meta" data-editable="price">LYVRA Classic</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Spicy Arrabbiata &amp; Sun-Dried Tomato Penne</span>
+                    <span class="dish-meta" data-editable="price">Artisanal</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Herb-Crusted Grilled Chicken &amp; Jus</span>
+                    <span class="dish-meta" data-editable="price">Main Course</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Loaded Peri-Peri Rooftop Sharing Platter</span>
+                    <span class="dish-meta" data-editable="price">For the Table</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- CARD 3: INDIAN -->
+            <article class="menu-card" data-category="indian">
+              <div class="menu-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1000&q=80"
+                  alt="Indian Kebabs and Rich Curries at LYVRA"
+                  loading="lazy"
+                />
+                <span class="menu-card__chapter">CHAPTER 03</span>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <span class="menu-card__tag">SPICE &amp; CHARCOAL</span>
+                  <h3 class="menu-card__title">Indian Heritage</h3>
+                </div>
+                <p class="menu-card__desc">
+                  Heirloom spice blends, smoky tandoor-kissed starters, slow-simmered gravies, and fragrant regional favourites crafted for sharing.
+                </p>
+                <ul class="menu-card__list">
+                  <li>
+                    <span class="dish-name">Charcoal Smoked Malai &amp; Tikka Kebabs</span>
+                    <span class="dish-meta" data-editable="price">Clay Oven</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Velvet Butter Masala &amp; Smoked Paneer</span>
+                    <span class="dish-meta" data-editable="price">Rich Gravy</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Deccan Spice Tawa Pulav &amp; Raita</span>
+                    <span class="dish-meta" data-editable="price">Regional</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Garlic Butter Naan &amp; Flaky Parathas</span>
+                    <span class="dish-meta" data-editable="price">Artisanal Bread</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- CARD 4: BEVERAGES & COFFEE -->
+            <article class="menu-card" data-category="beverages">
+              <div class="menu-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1000&q=80"
+                  alt="Specialty Coffee and Handcrafted Beverages at LYVRA"
+                  loading="lazy"
+                />
+                <span class="menu-card__chapter">CHAPTER 04</span>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <span class="menu-card__tag">BREWS &amp; ELIXIRS</span>
+                  <h3 class="menu-card__title">Coffee &amp; Coolers</h3>
+                </div>
+                <p class="menu-card__desc">
+                  From sun-lit specialty coffees and chilled sodas to botanical sunset mocktails, artisanal shakes, and zero-proof refreshers.
+                </p>
+                <ul class="menu-card__list">
+                  <li>
+                    <span class="dish-name">Signature Roast Cappuccino &amp; Latte</span>
+                    <span class="dish-meta" data-editable="price">Hot Brew</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Spiced Citrus &amp; Rosemary Fizz</span>
+                    <span class="dish-meta" data-editable="price">Botanical</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Iced Hazelnut Cold Brew</span>
+                    <span class="dish-meta" data-editable="price">Chilled</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Classic Chilled Sodas &amp; Mojitos</span>
+                    <span class="dish-meta" data-editable="price">Refresher</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- CARD 5: DESSERTS -->
+            <article class="menu-card" data-category="desserts">
+              <div class="menu-card__media">
+                <img
+                  src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=1000&q=80"
+                  alt="Decadent Desserts and Sweet Finale at LYVRA"
+                  loading="lazy"
+                />
+                <span class="menu-card__chapter">CHAPTER 05</span>
+              </div>
+              <div class="menu-card__body">
+                <div class="menu-card__header">
+                  <span class="menu-card__tag">THE FINALE</span>
+                  <h3 class="menu-card__title">Sweet Indulgence</h3>
+                </div>
+                <p class="menu-card__desc">
+                  End your evening beneath the stars with warm chocolate creations, artisanal scoops, and celebratory confections.
+                </p>
+                <ul class="menu-card__list">
+                  <li>
+                    <span class="dish-name">Sizzling Walnut Brownie &amp; Vanilla Bean</span>
+                    <span class="dish-meta" data-editable="price">Crowd Favourite</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Warm Molten Chocolate Ganache Cake</span>
+                    <span class="dish-meta" data-editable="price">Indulgent</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Creamy Cheesecake Slice of the Day</span>
+                    <span class="dish-meta" data-editable="price">Seasonal</span>
+                  </li>
+                  <li>
+                    <span class="dish-name">Custom Celebration Cakes (Pre-Order)</span>
+                    <span class="dish-meta" data-editable="price">Bespoke</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <!-- Bottom Progress & Hint -->
+        <div class="container menu-section__footer">
+          <div class="menu-progress">
+            <span class="menu-progress__label">SCROLL TO EXPLORE CHAPTERS</span>
+            <div class="menu-progress__track">
+              <div class="menu-progress__bar" id="menuProgressBar"></div>
+            </div>
+          </div>
+          <a href="#contact" class="link-arrow">
+            <span>Book a Table for Dinner</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. THE ROOFTOP EXPERIENCE
+         ========================================================= -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="section-eyebrow reveal-up">03 / THE ROOFTOP EXPERIENCE</span>
+          <h2 class="section-title" data-split="words">Where the Sky Meets the Table</h2>
+          <p class="section-desc reveal-up">
+            Designed with tactile warmth—checkered Edison-bulb ceilings, cascading greenery, cinema art walls, and open-air views over Sainikpuri’s tree-lined canopy.
+          </p>
+        </div>
+
+        <!-- Editorial Parallax Showcase -->
+        <div class="exp-showcase">
+          <!-- Feature 1: Large Panorama -->
+          <div class="exp-hero-card reveal-clip">
+            <div class="exp-hero-card__media parallax-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1800&q=85"
+                alt="Evening ambience and warm lighting at LYVRA Rooftop"
+                loading="lazy"
+                class="parallax-img"
+              />
+              <div class="exp-hero-card__overlay"></div>
+            </div>
+            <div class="exp-hero-card__content">
+              <span class="exp-badge">GOLDEN HOUR TO MIDNIGHT</span>
+              <h3>Beneath the Warm Canopy</h3>
+              <p>
+                As twilight settles over Sainikpuri, hundreds of warm filament bulbs ignite across our geometric ceiling grid—casting an intimate amber glow over every table.
+              </p>
+            </div>
+          </div>
+
+          <!-- Feature Grid: 3 Atmospheric Zones -->
+          <div class="exp-grid">
+            <div class="exp-card reveal-up">
+              <div class="exp-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80"
+                  alt="Open Air Sky Deck at LYVRA"
+                  loading="lazy"
+                />
+                <span class="exp-card__index">01</span>
+              </div>
+              <div class="exp-card__info">
+                <h4>The Open-Air Sky Deck</h4>
+                <p>Breeze-kissed perimeter seating framed by lush foliage—ideal for sunset coffees and starry dinners.</p>
+              </div>
+            </div>
+
+            <div class="exp-card reveal-up">
+              <div class="exp-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&w=900&q=80"
+                  alt="Cinema Poster Wall and Lounge Nooks"
+                  loading="lazy"
+                />
+                <span class="exp-card__index">02</span>
+              </div>
+              <div class="exp-card__info">
+                <h4>Pop-Culture &amp; Cinema Corner</h4>
+                <p>Expressive poster walls, industrial cage pendants, and relaxed lounge booths built for long conversations.</p>
+              </div>
+            </div>
+
+            <div class="exp-card reveal-up">
+              <div class="exp-card__img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=900&q=80"
+                  alt="Live Acoustic Stage and Big Screen Arena"
+                  loading="lazy"
+                />
+                <span class="exp-card__index">03</span>
+              </div>
+              <div class="exp-card__info">
+                <h4>Stage &amp; Screening Arena</h4>
+                <p>Engineered acoustics and high-definition projection transforming race days and band nights into electric spectacles.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. CELEBRATIONS & PRIVATE GATHERINGS
+         ========================================================= -->
+    <section class="section celebrations" id="celebrations">
+      <div class="container">
+        <div class="celebrations__top">
+          <div>
+            <span class="section-eyebrow reveal-up">04 / PRIVATE CELEBRATIONS &amp; MEETINGS</span>
+            <h2 class="section-title" data-split="words">Host Your Moments Above the City</h2>
+          </div>
+          <p class="celebrations__intro reveal-up">
+            Whether it’s an intimate milestone birthday, a club brotherhood reunion, or a relaxed off-site team meeting, LYVRA tailors the space, menu, and mood to your occasion.
+          </p>
+        </div>
+
+        <div class="celebrations__grid">
+          <!-- Celebration Card 1 -->
+          <article class="celeb-card reveal-up">
+            <div class="celeb-card__icon">
+              <i data-lucide="party-popper"></i>
+            </div>
+            <span class="celeb-card__tag">MILESTONES</span>
+            <h3 class="celeb-card__title">Birthday Soirées &amp; Anniversaries</h3>
+            <p class="celeb-card__text">
+              Reserved rooftop zones with warm fairy-light styling, custom buffet or à la carte platters across Chinese, Continental &amp; Indian cuisines, and cake tables.
+            </p>
+            <ul class="celeb-card__perks">
+              <li><i data-lucide="check"></i> Dedicated rooftop section</li>
+              <li><i data-lucide="check"></i> Customisable decor &amp; music</li>
+              <li><i data-lucide="check"></i> Curated group tasting menus</li>
+            </ul>
+            <button class="btn btn--outline btn--full celeb-inquire-btn" data-occasion="Birthday Celebration">
+              <span>Plan a Birthday</span>
+              <i data-lucide="arrow-up-right"></i>
+            </button>
+          </article>
+
+          <!-- Celebration Card 2 -->
+          <article class="celeb-card celeb-card--featured reveal-up">
+            <div class="celeb-card__icon">
+              <i data-lucide="users"></i>
+            </div>
+            <span class="celeb-card__tag">EXCLUSIVE GATHERINGS</span>
+            <h3 class="celeb-card__title">Private Parties &amp; Club Meetups</h3>
+            <p class="celeb-card__text">
+              From biker brotherhood anniversaries and alumni reunions to festive get-togethers—enjoy partial or full-rooftop buyouts with live acoustic setups.
+            </p>
+            <ul class="celeb-card__perks">
+              <li><i data-lucide="check"></i> Flexible seating for groups</li>
+              <li><i data-lucide="check"></i> Live band / AV screening support</li>
+              <li><i data-lucide="check"></i> Personalised beverage &amp; starter stations</li>
+            </ul>
+            <button class="btn btn--amber btn--full celeb-inquire-btn" data-occasion="Private Party / Buyout">
+              <span>Inquire for Private Event</span>
+              <i data-lucide="arrow-up-right"></i>
+            </button>
+          </article>
+
+          <!-- Celebration Card 3 -->
+          <article class="celeb-card reveal-up">
+            <div class="celeb-card__icon">
+              <i data-lucide="briefcase"></i>
+            </div>
+            <span class="celeb-card__tag">WORK &amp; CONVERSATIONS</span>
+            <h3 class="celeb-card__title">Meetings &amp; Corporate Mixers</h3>
+            <p class="celeb-card__text">
+              Trade boardroom walls for fresh air. Host daytime brainstorming sessions, client coffees, or evening team dinners in a calm, inspiring rooftop setting.
+            </p>
+            <ul class="celeb-card__perks">
+              <li><i data-lucide="check"></i> Quiet afternoon &amp; early-evening slots</li>
+              <li><i data-lucide="check"></i> Artisanal coffee &amp; working platters</li>
+              <li><i data-lucide="check"></i> Presentation &amp; screen capability</li>
+            </ul>
+            <button class="btn btn--outline btn--full celeb-inquire-btn" data-occasion="Corporate Meeting / Mixer">
+              <span>Book a Meeting Table</span>
+              <i data-lucide="arrow-up-right"></i>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    
+    <!-- =========================================================
+         8. ASYMMETRICAL VISUAL GALLERY
+         ========================================================= -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow reveal-up">05 / VISUAL ANTHOLOGY</span>
+          <h2 class="section-title" data-split="words">Glimpses of the LYVRA Vibe</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item gallery-item--tall reveal-clip" data-caption="Warm Checkered Canopy & Evening Glow">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80"
+              alt="Warm rooftop lighting at LYVRA"
+              loading="lazy"
+            />
+            <figcaption class="gallery-item__overlay">
+              <span>AMBIENCE</span>
+              <p>Warm Canopy Glow</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--wide reveal-clip" data-caption="Creamy Continental Pasta & Toasted Garlic Bread">
+            <img
+              src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=1200&q=80"
+              alt="Creamy pasta and garlic toast at LYVRA"
+              loading="lazy"
+            />
+            <figcaption class="gallery-item__overlay">
+              <span>CONTINENTAL</span>
+              <p>Artisanal Pasta &amp; Garlic Brioche</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal-clip" data-caption="High-Flame Chinese Wok Craft">
+            <img
+              src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80"
+              alt="Wok tossed Chinese delicacies"
+              loading="lazy"
+            />
+            <figcaption class="gallery-item__overlay">
+              <span>CHINESE</span>
+              <p>Wok-Fired Aromatics</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal-clip" data-caption="Specialty Brews & Unhurried Conversations">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=80"
+              alt="Specialty coffee and chilled beverages on rooftop table"
+              loading="lazy"
+            />
+            <figcaption class="gallery-item__overlay">
+              <span>CAFÉ CULTURE</span>
+              <p>Coffee &amp; Conversations</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--wide reveal-clip" data-caption="Live Acoustic Band Nights & Brotherhood Gatherings">
+            <img
+              src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1200&q=80"
+              alt="Live music gig and crowd energy"
+              loading="lazy"
+            />
+            <figcaption class="gallery-item__overlay">
+              <span>LIVE NIGHTS</span>
+              <p>Acoustic Sessions &amp; Screenings</p>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal-clip" data-caption="Indian Charcoal Kebabs & Sharing Platters">
+            <img
+              src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80"
+              alt="Charcoal grilled Indian kebabs"
+              loading="lazy"
+            />
+            <figcaption class="gallery-item__overlay">
+              <span>INDIAN</span>
+              <p>Charcoal &amp; Spice</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. LOCATION, CONTACT & WHATSAPP RESERVATION
+         ========================================================= -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__grid">
+
+          <!-- Left Column: Location Details & Map Card -->
+          <div class="contact__info">
+            <span class="section-eyebrow reveal-up">07 / VISIT &amp; CONNECT</span>
+            <h2 class="section-title" data-split="words">Find Us in Sainikpuri</h2>
+            <p class="contact__desc reveal-up">
+              Drop in for a golden-hour coffee, reserve a table for dinner, or plan your next celebration under the open sky.
+            </p>
+
+            <div class="contact__cards">
+              <div class="info-card reveal-up">
+                <div class="info-card__icon">
+                  <i data-lucide="map-pin"></i>
+                </div>
+                <div>
+                  <span class="info-card__label">LOCATION</span>
+                  <h3 class="info-card__title">Sainikpuri, Hyderabad</h3>
+                  <p class="info-card__sub">Telangana, India</p>
+                  <a href="https://www.google.com/maps/place/THE+LYVRA+ROOFTOP+CAF%C3%89+%26+RESTO/@17.4887982,78.5370554,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb9b6c3c49ebe5:0x4052353ac5b8ff3!8m2!3d17.4887982!4d78.5396303!16s%2Fg%2F11yny0n5c7?authuser=0&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="info-card__link">
+                    <span>Get Directions on Google Maps</span>
+                    <i data-lucide="arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div class="info-card reveal-up">
+                <div class="info-card__icon">
+                  <i data-lucide="instagram"></i>
+                </div>
+                <div>
+                  <span class="info-card__label">INSTAGRAM &amp; UPDATES</span>
+                  <h3 class="info-card__title">@the_lyvra_rooftop</h3>
+                  <p class="info-card__sub">DM for instant slot registrations, screening updates &amp; event passes.</p>
+                  <a href="https://www.instagram.com/the_lyvra_rooftop/" target="_blank" rel="noopener noreferrer" class="info-card__link">
+                    <span>Open Instagram Profile</span>
+                    <i data-lucide="arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Google Maps Placeholder Card -->
+            <div class="map-card reveal-up">
+              <div class="map-card__visual">
+                <!-- Embedded clean dark-styled map of Sainikpuri, Hyderabad + direct verified link overlay -->
+                <iframe
+                  title="LYVRA Rooftop Café & Resto Sainikpuri Map"
+                  src="https://www.google.com/maps?q=Sainikpuri,Hyderabad,Telangana&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  class="map-card__iframe"
+                ></iframe>
+                <div class="map-card__overlay">
+                  <div class="map-card__pin">
+                    <span class="map-card__pulse"></span>
+                    <i data-lucide="navigation"></i>
+                  </div>
+                  <div class="map-card__overlay-text">
+                    <strong>LYVRA Rooftop Café &amp; Resto</strong>
+                    <span>Sainikpuri, Hyderabad</span>
+                  </div>
+                  <a href="https://www.google.com/maps/place/THE+LYVRA+ROOFTOP+CAF%C3%89+%26+RESTO/@17.4887982,78.5370554,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb9b6c3c49ebe5:0x4052353ac5b8ff3!8m2!3d17.4887982!4d78.5396303!16s%2Fg%2F11yny0n5c7?authuser=0&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="btn btn--amber btn--sm">
+                    <span>Open Map</span>
+                    <i data-lucide="external-link"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Reservation & WhatsApp Concierge Form -->
+          <div class="contact__form-wrap reveal-up">
+            <div class="reservation-card">
+              <div class="reservation-card__header">
+                <span class="pill-badge">
+                  <span class="pill-badge__dot"></span>
+                  INSTANT CONCIERGE
+                </span>
+                <h3 class="reservation-card__title">Reserve Your Rooftop Table</h3>
+                <p class="reservation-card__sub">
+                  Configure your table request below and send it directly via WhatsApp or Instagram DM.
+                </p>
+              </div>
+
+              <form class="reservation-form" id="reservationForm" novalidate>
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="guestName">Your Name *</label>
+                    <input type="text" id="guestName" name="guestName" placeholder="e.g. Manoj" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="guestCount">Party Size *</label>
+                    <select id="guestCount" name="guestCount" required>
+                      <option value="2 Guests">2 Guests (Table for Two)</option>
+                      <option value="3-4 Guests" selected>3 – 4 Guests</option>
+                      <option value="5-8 Guests">5 – 8 Guests (Group Table)</option>
+                      <option value="10-20 Guests">10 – 20 Guests (Celebration)</option>
+                      <option value="20+ Guests (Private Event)">20+ Guests (Private Event / Buyout)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="resDate">Preferred Date *</label>
+                    <input type="date" id="resDate" name="resDate" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="resTime">Time Slot *</label>
+                    <select id="resTime" name="resTime" required>
+                      <option value="Afternoon (1:00 PM - 4:00 PM)">Afternoon (1:00 PM – 4:00 PM)</option>
+                      <option value="Sunset / Golden Hour (5:00 PM - 7:00 PM)">Golden Hour (5:00 PM – 7:00 PM)</option>
+                      <option value="Dinner Service (7:30 PM - 9:30 PM)" selected>Dinner (7:30 PM – 9:30 PM)</option>
+                      <option value="Late Evening (9:30 PM Onwards)">Late Evening (9:30 PM Onwards)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="resOccasion">Experience / Occasion</label>
+                  <select id="resOccasion" name="resOccasion">
+                    <option value="Rooftop Dining">Casual Rooftop Dining</option>
+                    <option value="Birthday Celebration">Birthday Celebration</option>
+                    <option value="Private Party / Buyout">Private Celebration / Group Party</option>
+                    <option value="Corporate Meeting / Mixer">Meeting &amp; Coffee Session</option>
+                    <option value="F1 Live Screening">F1 Grand Prix Live Screening</option>
+                    <option value="Live Band Night">Live Band / Acoustic Night</option>
+                    <option value="Live Screening Slot">Sports / Esports Screening</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="resNotes">Special Requests (Optional)</label>
+                  <textarea id="resNotes" name="resNotes" rows="3" placeholder="Sky-deck seating preference, cake arrangement, dietary notes..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                  <button type="submit" class="btn btn--whatsapp btn--full magnetic-btn">
+                    <i data-lucide="message-circle"></i>
+                    <span>Reserve via WhatsApp</span>
+                  </button>
+                </div>
+
+                <p class="form-footnote">
+                  Prefer Instagram? <a href="https://www.instagram.com/the_lyvra_rooftop/" target="_blank" rel="noopener noreferrer">Message @the_lyvra_rooftop</a> directly.
+                </p>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       10. FOOTER
+       ========================================================= -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand-col">
+          <a href="#hero" class="brand brand--footer">
+            <span class="brand__name">LYVRA</span>
+            <span class="brand__sub">ROOFTOP CAFÉ &amp; RESTO</span>
+          </a>
+          <p class="footer__tagline">
+            Above the Ordinary. Beyond the Everyday.<br />
+            Chinese • Continental • Indian | Global flavours &amp; rooftop vibes in Sainikpuri, Hyderabad.
+          </p>
+          <div class="footer__socials">
+            <a href="https://www.instagram.com/the_lyvra_rooftop/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
+              <i data-lucide="instagram"></i>
+              <span>@the_lyvra_rooftop</span>
+            </a>
+            <a href="https://www.google.com/maps/place/THE+LYVRA+ROOFTOP+CAF%C3%89+%26+RESTO/@17.4887982,78.5370554,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb9b6c3c49ebe5:0x4052353ac5b8ff3!8m2!3d17.4887982!4d78.5396303!16s%2Fg%2F11yny0n5c7?authuser=0&entry=ttu&g_ep=EgoyMDI2MTEwMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Google Maps">
+              <i data-lucide="map-pin"></i>
+              <span>Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer__nav-col">
+          <h4 class="footer__heading">Explore</h4>
+          <ul class="footer__links">
+            <li><a href="#about">About LYVRA</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#experience">The Rooftop</a></li>
+            <li><a href="#celebrations">Celebrations</a></li>
+            <li><a href="#gallery">Visual Gallery</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__nav-col">
+          <h4 class="footer__heading">Experiences</h4>
+          <ul class="footer__links">
+            <li><a href="#menu">Chinese Wok &amp; Baos</a></li>
+            <li><a href="#menu">Continental Pastas &amp; Grills</a></li>
+            <li><a href="#menu">Indian Heritage &amp; Kebabs</a></li>
+            <li><a href="#celebrations">Private Parties &amp; Meetings</a></li>
+          </ul>
+        </div>
+
+        <div class="footer__nav-col">
+          <h4 class="footer__heading">Visit Us</h4>
+          <p class="footer__address">
+            📍 Sainikpuri, Hyderabad<br />
+            Telangana, India
+          </p>
+          <!-- Editable Operating Hours Placeholder -->
+          <p class="footer__hours" data-editable="hours">
+            <strong>Hours:</strong> Open Daily • Afternoon to Late Night
+          </p>
+          <a href="#contact" class="link-arrow">
+            <span>Reserve a Table</span>
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Giant Brand Watermark -->
+      <div class="footer__watermark" aria-hidden="true">LYVRA ROOFTOP</div>
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="currentYear"></span> LYVRA Rooftop Café &amp; Resto, Sainikpuri. All rights reserved.</p>
+        <button class="back-to-top" id="backToTop" aria-label="Back to top">
+          <span>BACK TO TOP</span>
+          <i data-lucide="arrow-up"></i>
+        </button>
+      </div> 
+
+      <div class="developer-credit">
+  Designed & Developed by
+  <a
+    href="https://www.linkedin.com/in/mdabdallahkhan/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="developer-link"
+  >
+    MD ABDALLAH KHAN 
+    <span class="linkedin-icon">↗</span>
+  </a>
+</div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       INTERACTIVE MODALS (FULL TASTING INDEX & LIGHTBOX & RESERVATION PREVIEW)
+       ========================================================= -->
+
+  <!-- Full Menu Tasting Index Modal -->
+  <div class="modal" id="menuModal" aria-hidden="true" role="dialog" aria-labelledby="menuModalTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <div>
+          <span class="section-eyebrow">LYVRA CULINARY INDEX</span>
+          <h3 class="modal__title" id="menuModalTitle">Chinese • Continental • Indian</h3>
+        </div>
+        <button class="modal__close" data-close-modal aria-label="Close Menu Index">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal__body">
+        <p class="modal__note">
+          <!-- Editable note for restaurant management -->
+          Our kitchen prepares dishes fresh to order. Ask our rooftop servers for seasonal specials, custom spice levels, and group celebration packages.
+        </p>
+        <div class="modal-menu-grid">
+          <div class="modal-menu-col">
+            <h4>Chinese Wok &amp; Starters</h4>
+            <ul>
+              <li><span>Crispy Honey Chilli Lotus Stem</span><em>Signature</em></li>
+              <li><span>Schezwan Pepper Paneer / Chicken</span><em>Spicy</em></li>
+              <li><span>Burnt Garlic Hakka Noodles</span><em>Classic</em></li>
+              <li><span>Sichuan Chilli Basil Fried Rice</span><em>Wok</em></li>
+              <li><span>Crispy Vegetable / Chicken Spring Rolls</span><em>Starter</em></li>
+            </ul>
+          </div>
+          <div class="modal-menu-col">
+            <h4>Continental Comfort</h4>
+            <ul>
+              <li><span>Creamy Alfredo Pasta &amp; Garlic Toast</span><em>Must Try</em></li>
+              <li><span>Classic Spicy Arrabbiata Pasta</span><em>Artisanal</em></li>
+              <li><span>Herb-Crusted Grilled Chicken Steak</span><em>Chef’s Special</em></li>
+              <li><span>Peri-Peri Fries &amp; Loaded Nachos</span><em>Screening Platter</em></li>
+              <li><span>Toasted Garlic Cheese Brioche</span><em>Sides</em></li>
+            </ul>
+          </div>
+          <div class="modal-menu-col">
+            <h4>Indian &amp; Clay Oven</h4>
+            <ul>
+              <li><span>Charcoal Smoked Malai Tikka</span><em>Tandoor</em></li>
+              <li><span>Angara Paneer / Chicken Tikka</span><em>Smoky</em></li>
+              <li><span>Velvet Butter Masala Gravy</span><em>Rich</em></li>
+              <li><span>Deccan Spice Tawa Specials</span><em>Regional</em></li>
+              <li><span>Artisanal Garlic Naan &amp; Roti</span><em>Breads</em></li>
+            </ul>
+          </div>
+          <div class="modal-menu-col">
+            <h4>Coffee, Coolers &amp; Finale</h4>
+            <ul>
+              <li><span>Artisanal Hot Cappuccino &amp; Latte</span><em>Café</em></li>
+              <li><span>Iced Cold Brew &amp; Frappes</span><em>Chilled</em></li>
+              <li><span>Botanical Mojitos &amp; Iced Teas</span><em>Refreshers</em></li>
+              <li><span>Sizzling Walnut Brownie with Ice Cream</span><em>Dessert</em></li>
+              <li><span>Warm Molten Chocolate Cake</span><em>Dessert</em></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="modal__footer">
+        <a href="#contact" class="btn btn--amber" data-close-modal>
+          <span>Reserve a Table Now</span>
+          <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image Lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close Lightbox">
+      <i data-lucide="x"></i>
+    </button>
+    <div class="lightbox__content">
+      <img src="" alt="" class="lightbox__img" id="lightboxImg" />
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Toast Notification for Reservation Confirmation -->
+  <div class="toast" id="reservationToast" role="status" aria-live="polite">
+    <div class="toast__icon">
+      <i data-lucide="check-circle-2"></i>
+    </div>
+    <div class="toast__body">
+      <strong id="toastTitle">Reservation Request Ready</strong>
+      <p id="toastMessage">Launching WhatsApp concierge...</p>
+    </div>
+  </div>
+
+  <!-- CDN Scripts: Lucide Icons, GSAP & ScrollTrigger -->
+  <script src="https://unpkg.com/lucide@0.577.0"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Main Application Script -->
+  <script src="script.js"></script>
+  
+</body>
+</html>
